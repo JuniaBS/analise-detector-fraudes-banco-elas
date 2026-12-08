@@ -150,8 +150,6 @@ O limiar de 0,3 foi adotado como referência equilibrada, por melhorar a detecç
 │   ├── comparacao_modelos.png
 │   └── impacto_limiares.png
 └── ml/
-    ├── projeto.ipynb
-    ├── transacoes_equipe_07.csv
     ├── modelo_fraude.joblib
     ├── colunas.joblib
     └── predict.py
