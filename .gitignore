@@ -1,0 +1,10 @@
+# Material de orientação do projeto — não enviar ao repositório
+/Projeto 3 - O detector de fraudes do Banco Elas.pdf
+
+# Artefatos duplicados gerados na raiz durante a execução local
+/modelo_fraude.joblib
+/colunas.joblib
+
+# Arquivos temporários de desenvolvimento
+__pycache__/
+.ipynb_checkpoints/
